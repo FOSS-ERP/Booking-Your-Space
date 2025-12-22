@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "field:room_name",
  "creation": "2025-12-05 15:12:50.482840",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -28,7 +29,8 @@
    "fieldtype": "Data",
    "in_list_view": 1,
    "label": "Room Name",
-   "reqd": 1
+   "reqd": 1,
+   "unique": 1
   },
   {
    "fieldname": "capacity",
@@ -83,10 +85,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-12-14 16:53:28.682068",
+ "modified": "2025-12-20 12:21:33.217695",
  "modified_by": "Administrator",
  "module": "Booking App",
  "name": "Meeting Room",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {

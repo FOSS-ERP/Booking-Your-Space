@@ -18,6 +18,7 @@
   {
    "fieldname": "amenity",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "Amenity",
    "options": "Amenities"
   }
@@ -26,7 +27,7 @@
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2025-12-14 16:53:07.447649",
+ "modified": "2025-12-14 20:36:02.553309",
  "modified_by": "Administrator",
  "module": "Booking App",
  "name": "Meeting Room Items",

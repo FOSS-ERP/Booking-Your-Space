@@ -7,14 +7,16 @@
  "field_order": [
   "section_break_zgny",
   "meeting_room",
-  "from_time",
   "booking_date",
+  "from_time",
+  "to_time",
   "amount",
   "purpose",
   "amended_from",
   "column_break_calv",
+  "booking_plan",
+  "customer",
   "booked_by",
-  "to_time",
   "status",
   "payment_status"
  ],
@@ -29,20 +31,17 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Meeting Room",
-   "options": "Meeting Room",
-   "reqd": 1
+   "options": "Meeting Room"
   },
   {
    "fieldname": "from_time",
    "fieldtype": "Time",
-   "label": "From Time",
-   "reqd": 1
+   "label": "From Time"
   },
   {
    "fieldname": "booking_date",
    "fieldtype": "Date",
-   "label": "Booking Date",
-   "reqd": 1
+   "label": "Booking Date"
   },
   {
    "fieldname": "amount",
@@ -77,8 +76,7 @@
   {
    "fieldname": "to_time",
    "fieldtype": "Time",
-   "label": "To Time",
-   "reqd": 1
+   "label": "To Time"
   },
   {
    "fieldname": "status",
@@ -91,13 +89,25 @@
    "fieldtype": "Select",
    "label": "Payment Status",
    "options": "\nPaid\nUnpaid"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "booking_plan",
+   "fieldtype": "Link",
+   "label": "Booking Plan",
+   "options": "Booking Plan"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-12-14 16:53:15.469234",
+ "modified": "2025-12-20 20:47:02.738005",
  "modified_by": "Administrator",
  "module": "Booking App",
  "name": "Booking",

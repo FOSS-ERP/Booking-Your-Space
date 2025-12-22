@@ -10,4 +10,8 @@ class Booking(Document):
 
 @frappe.whitelist()
 def get_all_seats():
-	return frappe.db.get_list("Seats", pluck="name")
+	return frappe.db.get_list("Seats", order_by = "creation", pluck="name")
+
+@frappe.whitelist()
+def get_meeting_rooms():
+	return frappe.db.get_all("Meeting Room", fields=["room_name", "capacity", "location", "rate_per_hour", "image", "description"])
